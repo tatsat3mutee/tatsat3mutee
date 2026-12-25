@@ -1,85 +1,27 @@
-<h1 align="center">Hey, I'm Tatsat Pandey 👋</h1>
+# Tatsat Pandey
 
-<p align="center">
-  <b>AI Platform Engineer · Application Developer @ IBM · MTech DS&E @ BITS Pilani</b><br/>
-  Building AI-native systems at the intersection of GenAI, cloud, and telecom billing
-</p>
+AI platform engineer. I build retrieval systems that check their own answers, and tools for developers who work with AI. I'm also doing an MTech in Data Science & Engineering at BITS Pilani.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tatsat-pandey/"><img src="https://img.shields.io/badge/LinkedIn-tatsat--pandey-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/pandey_tatsat"><img src="https://img.shields.io/badge/X-@pandey__tatsat-000000?style=flat&logo=x&logoColor=white"/></a>
-  <a href="https://linktr.ee/surkhaab"><img src="https://img.shields.io/badge/Linktree-surkhaab-39E09B?style=flat&logo=linktree&logoColor=white"/></a>
-</p>
+[Website](https://tatsatpandey.com) · [LinkedIn](https://www.linkedin.com/in/tatsat-pandey/) · [X](https://twitter.com/pandey_tatsat)
 
----
+## Projects
 
-## 🧠 What I'm Working On
+**[Grounded RAG](https://github.com/tatsat3mutee/grounded-rag)** · Java, Spring Boot, Spring AI, pgvector<br>
+Answers questions from your documents, cites its sources and checks every citation and number before replying. If the documents don't have the answer, it says so.
 
-- **MTech Dissertation** — *Adaptive Ensemble Drift Detection (AEDD)* for telecom churn prediction using IBM Telco + Maven Analytics datasets. Combines XGBoost, ADWIN, Page-Hinkley, KSWIN, and ensemble drift scoring with MLflow tracking and a Streamlit dashboard.
-- **GitHub Copilot Enablement** — Leading Advanced Agent Mode & Integrated Browser training sessions for ~200 developers and testers across a large-scale Gen AI Developer Enablement program at IBM.
-- **BillingLM** — Internal knowledge workspace for a telecom billing microservices team, built on PostgreSQL + ChromaDB + Unstructured.io + Claude API.
+**[LedgerLM](https://github.com/tatsat3mutee/ledgerlm)** · JavaScript, VS Code extension<br>
+Shows what Claude Code, GitHub Copilot, Codex CLI and OpenCode cost you, by project and by client. Everything stays on your computer.
 
----
+**[Diffbrief](https://github.com/tatsat3mutee/devpulse)** · TypeScript, Astro · [live site](https://diffbrief.vercel.app)<br>
+A daily pick of engineering stories for people who build AI and large systems.
 
-## 🏗️ Featured Projects
+**[Telecom billing root-cause analysis](https://github.com/tatsat3mutee/multiagent-rag-telecom-billing-rca)** · Python, LangGraph, ChromaDB<br>
+My MTech thesis. Four agents investigate a billing anomaly, question the explanation and write a structured report.
 
-| Project | What it does | Stack |
-|--------|--------------|-------|
-| [multiagent-rag-telecom-billing-rca](https://github.com/tatsat3mutee/multiagent-rag-telecom-billing-rca) | Multi-agent RAG system for telecom billing anomaly root cause analysis | LangGraph · ChromaDB · MLflow · IsolationForest · Streamlit |
-| [AskRag](https://github.com/tatsat3mutee/AskRag) | Retrieval-augmented Q&A over custom document corpora | Python · RAG · FastAPI |
-| Smart Self-Healing RPA Bot *(IBM Techathon)* | LangGraph-based bot for telecom order fallout detection, AI-driven RCA, auto-retry, and human approval gates | LangGraph · FastAPI · Streamlit · ChromaDB |
-| Telecom Contract PDF Intelligence | Extracts pricing tables from service contract PDFs into MySQL for billing discrepancy detection | PyMuPDF · Docling · Tesseract · Redis/rq |
+## Open source
 
----
+I contribute to [microsoft/apm](https://github.com/microsoft/apm/pulls?q=is%3Apr+author%3Atatsat3mutee), mostly tests that check what they claim to, and small bug fixes.
 
-## 🛠️ Tech Stack
+## Tools I use
 
-**AI / ML**
-`LangGraph` `LangChain` `ChromaDB` `MLflow` `SHAP` `XGBoost` `scikit-learn` `River` `Streamlit`
-
-**Backend**
-`Java` `Spring Boot` `FastAPI` `Python` `WildFly` `REST APIs`
-
-**Cloud & DevOps**
-`Azure` `AKS` `Azure DevOps` `GitHub Actions` `Docker` `JFrog Artifactory`
-
-**Data**
-`pandas` `MySQL` `PostgreSQL` `Apache Kafka`
-
-**GenAI Tooling**
-`GitHub Copilot` `Claude API` `Azure OpenAI` `LiteLLM`
-
----
-
-## 📚 Currently Learning
-
-- Drift detection libraries: `River`, `alibi-detect`, `evidently`
-- Advanced MLflow experiment tracking and model registry
-- SHAP explainability for ensemble churn models
-
----
-
-## 🎓 Education
-
-**MTech in Data Science & Engineering** — BITS Pilani *(ongoing, alongside full-time role at IBM)*
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tatsat3mutee&show_icons=true&theme=default&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatsat3mutee&layout=compact&theme=default&hide_border=true" height="160"/>
-</p>
-
----
-
-## 📌 Domain Depth
-
-I work in **telecom billing** — CDR processing, mediation, rating engines, invoice generation, and billing microservice architecture. Most of my applied AI work is grounded in this domain: anomaly detection, churn prediction, contract intelligence, and RAG-based knowledge systems for billing teams.
-
----
-
-<p align="center">
-  <i>Open to collaborations on AI-native backend systems, RAG tooling, and drift-aware ML pipelines.</i>
-</p>
+Python · TypeScript · Java · FastAPI · Spring Boot · LangGraph · PostgreSQL · Docker · GitHub Actions
